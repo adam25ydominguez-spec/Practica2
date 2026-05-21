@@ -1,2 +1,6 @@
 Hola caracola
+Línia 1
+Línia 2
+Línia 3
+Canvi alumne A
 Soy el mejor, el alumno B
